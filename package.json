@@ -1,0 +1,14 @@
+{
+  "name": "team-availability-tracker",
+  "version": "1.0.0",
+  "description": "Dashboard of users with availability toggles that sync live to every connected client via Server-Sent Events",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

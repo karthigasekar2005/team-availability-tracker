@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Team Availability</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div>
+        <h1 class="font-display">Team Availability</h1>
+        <p class="subtitle">Toggle your status — everyone watching this page sees it instantly.</p>
+      </div>
+      <span id="liveDot" class="live-dot" title="Live connection status"></span>
+    </header>
+
+    <div id="errorBanner" class="error-banner" hidden><span></span></div>
+
+    <div id="grid" class="grid"></div>
+
+    <form id="addForm" class="add-form">
+      <input id="addName" type="text" placeholder="Add a team member" maxlength="40" required />
+      <input id="addRole" type="text" placeholder="Role (optional)" maxlength="40" />
+      <button type="submit" class="btn-add">Add</button>
+    </form>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
